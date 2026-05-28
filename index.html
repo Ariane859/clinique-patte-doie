@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinique [NOM CLINIQUE]</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f8fb;
+      color: #333;
+    }
+
+    header {
+      background-color: #1a6e9e;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header .logo {
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    header .logo span {
+      color: #a8d8f0;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1a6e9e, #0d4f75);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      opacity: 0.9;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 28px;
+      color: #1a6e9e;
+      margin-bottom: 40px;
+    }
+
+    .coordonnees {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .card .icon {
+      font-size: 36px;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      color: #1a6e9e;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: #0d4f75;
+      color: #cde8f5;
+      text-align: center;
+      padding: 24px;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Clinique <span>[NOM CLINIQUE]</span></div>
+  </header>
+
+  <section class="hero">
+    <h1>Bienvenue à la Clinique [NOM CLINIQUE]</h1>
+    <p>[SLOGAN OU PHRASE DE BIENVENUE]</p>
+  </section>
+
+  <section class="coordonnees">
+    <h2 class="section-title">Nos Coordonnées</h2>
+    <div class="cards">
+
+      <div class="card">
+        <div class="icon">📍</div>
+        <h3>Adresse</h3>
+        <p>[ADRESSE COMPLÈTE]</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">📞</div>
+        <h3>Téléphone</h3>
+        <p>[NUMÉRO DE TÉLÉPHONE]</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">✉️</div>
+        <h3>Email</h3>
+        <p>[EMAIL DE LA CLINIQUE]</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🕐</div>
+        <h3>Horaires</h3>
+        <p>[JOURS ET HEURES D'OUVERTURE]</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Clinique [NOM CLINIQUE] — Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
