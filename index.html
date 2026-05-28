@@ -15,6 +15,9 @@
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       background-color: #f4f8fb;
       color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
     }
 
     header {
@@ -37,10 +40,14 @@
     }
 
     .hero {
-      background: linear-gradient(135deg, #1a6e9e, #0d4f75);
-      color: white;
+      background-color: #f4f8fb;
+      color: #333;
       text-align: center;
       padding: 80px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1;
     }
 
     .hero h1 {
@@ -120,15 +127,15 @@
 <body>
 
   <header>
-    <div class="logo">Clinique <span>[NOM CLINIQUE]</span></div>
+    <div class="logo">Clinique <span>PATTE D'OIE</span></div>
   </header>
 
   <section class="hero">
-    <h1>Bienvenue à la Clinique [NOM CLINIQUE]</h1>
-    <p>[SLOGAN OU PHRASE DE BIENVENUE]</p>
+    <h1>Bienvenue à la Clinique PATTE D'OIE</h1>
+    <!-- <p>[SLOGAN OU PHRASE DE BIENVENUE]</p> -->
   </section>
 
-  <section class="coordonnees">
+  <!-- <section class="coordonnees">
     <h2 class="section-title">Nos Coordonnées</h2>
     <div class="cards">
 
@@ -157,10 +164,10 @@
       </div>
 
     </div>
-  </section>
+  </section> -->
 
   <footer>
-    <p>&copy; 2026 Clinique [NOM CLINIQUE] — Tous droits réservés</p>
+    <p>&copy; 2026 Clinique PATTE D'OIE — Tous droits réservés</p>
   </footer>
 
 </body>
